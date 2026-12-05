@@ -37,7 +37,7 @@ try {
 } finally { $taskOuter.Dispose() }
 
 # Explicit allowlist: no SDK, local profile, lab project, .git directory or generated files.
-$taskInputs = @('src','docs','.github','README.md','CHANGELOG.md','RELEASING.md',
+$taskInputs = @('src','docs','.github','README.md','CHANGELOG.md','AGENTS.md',
     '.gitignore','.gitattributes','build.gradle','settings.gradle','gradle','gradlew','gradlew.bat',
     'build.ps1','test.ps1','test-core.ps1','integration-test.ps1','package-release.ps1')
 if (Test-Path -LiteralPath (Join-Path $taskRoot 'LICENSE')) { $taskInputs += 'LICENSE' }
